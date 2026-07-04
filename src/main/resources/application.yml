@@ -1,0 +1,8 @@
+server:
+  servlet:
+    context-path: /exact-wms/api
+
+
+spring:
+  mongodb:
+    uri: ${MONGO_DB_URI:}
